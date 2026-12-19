@@ -1,0 +1,12 @@
+{
+  "name": "Codex of the Hollow Choir",
+  "subtitle": "Recovered fragments",
+  "landing_text": "$(o)These pages were found sealed in a cage that still hummed.$()$(br2)The Choir learned to read the $(#3fe0d0)Soul ARN$() of every living thing, to copy it, and to sing it back. Their cages remain. Their science can be rebuilt.",
+  "book_texture": "patchouli:textures/gui/book_cyan.png",
+  "model": "patchouli:book_cyan",
+  "creative_tab": "soulscience:main",
+  "use_resource_pack": true,
+  "show_progress": false,
+  "version": 1,
+  "i18n": false
+}

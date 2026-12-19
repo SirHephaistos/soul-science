@@ -1,0 +1,14 @@
+{
+  "name": "Shattered Spawner",
+  "icon": "soulscience:shattered_spawner",
+  "category": "soulscience:cages",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:shattered_spawner",
+      "text": "Break a dungeon spawner with $(l)Silk Touch$() on a $(l)diamond$() pickaxe or better and the cage comes away in one broken piece.$(br2)Any other tool destroys it as usual.",
+      "title": "Shattered Spawner"
+    }
+  ]
+}

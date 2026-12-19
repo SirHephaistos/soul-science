@@ -18,7 +18,7 @@ repositories {
 	maven { url = 'https://maven.jamieswhiteshirt.com/libs-release' }
 	maven { url = 'https://raw.githubusercontent.com/Fuzss/modresources/main/maven/' }
 	maven { url = 'https://maven.tterrag.com/' }
-	maven { url = 'https://maven.blamejared.com/' }
+	maven { url = 'https://maven.blamejared.com/'; content { includeGroup 'vazkii.patchouli' } }
 	maven { url = 'https://jitpack.io/' }
 	maven { url = 'https://maven.createmod.net' } // Flywheel, Ponder
 	mavenCentral()
@@ -45,6 +45,9 @@ dependencies {
 	modImplementation "dev.emi:trinkets:${project.trinkets_version}"
 
 	// Create: the Anima Restructurator is a kinetic machine.
+	// Patchouli: optional guide book, runtime only in dev.
+	modLocalRuntime "vazkii.patchouli:Patchouli:1.20.1-84-FABRIC"
+
 	modImplementation("com.simibubi.create:create-fabric-${project.minecraft_version}:${project.create_version}") {
 		exclude group: 'com.github.AlphaMode', module: 'fakeplayerapi'
 	}

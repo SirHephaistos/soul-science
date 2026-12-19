@@ -1,0 +1,18 @@
+{
+  "name": "Resonant Spawner",
+  "icon": "soulscience:resonant_spawner",
+  "category": "soulscience:cages",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:resonant_spawner",
+      "text": "A cage with its song restored. Use a $(item)Soul ARN Phial$() on it to tune it to that creature; a new phial replaces the old song.$(br2)It ignores light and ground rules, so cows will spawn in a cave. A redstone signal silences it.",
+      "title": "Resonant Spawner"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mined with a pickaxe, it keeps its creature and its settings."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Soul ARN",
+  "icon": "minecraft:echo_shard",
+  "category": "soulscience:lore",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every creature carries a helix of soul-light. The Choir called it $(#3fe0d0)Anima Resonance Nucleotide$(), the Soul ARN.$(br2)It cannot be seen in one death. Each death leaves a faint, noisy imprint. Only many deaths of one kind, laid over each other, resolve into a clean strand.",
+      "title": "Soul ARN"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(o)Cycle 412. Subject strand: Ovis. Twenty-one resonances collected before the helix stabilised. The cage sang it back on the first attempt. Brother Iveth wept. I did not. Something in the playback was listening.$()"
+    }
+  ]
+}

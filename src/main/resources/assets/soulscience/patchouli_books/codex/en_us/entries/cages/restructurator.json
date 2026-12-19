@@ -1,0 +1,19 @@
+{
+  "name": "Anima Restructurator",
+  "icon": "soulscience:anima_restructurator",
+  "category": "soulscience:cages",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:anima_restructurator",
+      "text": "Our reconstruction of the Choir's cage-forge, driven by rotation instead of whatever they used.$(br2)Power it with a shaft from $(l)below$() at $(#3fe0d0)64 RPM$() or more. Faster shafts work faster.",
+      "title": "Anima Restructurator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Insert by hand, funnel, hopper or belt: a $(item)Shattered Spawner$(), 4 $(item)Echo Shards$() and a $(item)Netherite Scrap$().$(br2)Pipe in $(#3fe0d0)1000 mB of liquid experience$() (Create Enchantment Industry). Without it, 16 Experience Nuggets work instead.$(br2)Empty hand on the machine takes the result; $(k:sneak) + empty hand takes the inputs back.",
+      "title": "Restructuring"
+    }
+  ]
+}

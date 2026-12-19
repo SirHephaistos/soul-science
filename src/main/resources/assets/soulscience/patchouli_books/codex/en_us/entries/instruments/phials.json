@@ -1,0 +1,20 @@
+{
+  "name": "ARN Phials",
+  "icon": "soulscience:arn_phial",
+  "category": "soulscience:instruments",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:arn_phial",
+      "text": "Glass, amethyst and soul sand: four empty phials per craft.$(br2)Use a Siphon with a complete strand while an empty phial is in your inventory to bottle it.",
+      "title": "Empty Phial"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:filled_arn_phial",
+      "text": "A bottled strand, tinted by its creature. It remembers exactly one kind, modded or not, passive or hostile.",
+      "title": "Soul ARN Phial"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "The Cages",
+  "icon": "minecraft:spawner",
+  "category": "soulscience:lore",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The spawners in old dungeons are Choir $(#3fe0d0)Resonance Cages$(). Over centuries their strands decayed until only hostile echoes repeat.$(br2)That is why they only make monsters: what is left of the song is the part that hates.",
+      "title": "Ruined Cages"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(o)Cycle 9xx (date burned). We sequenced every beast of the field and the deep. The Prior now asks that we sequence ourselves. I have hidden this journal in a cage. If you read it, do not answer him.$()"
+    }
+  ]
+}

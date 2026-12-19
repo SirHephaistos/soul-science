@@ -1,0 +1,24 @@
+{
+  "name": "Soul Siphon",
+  "icon": "soulscience:soul_siphon",
+  "category": "soulscience:instruments",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:soul_siphon",
+      "text": "Worn in the $(l)charm$() slot (or carried). The first creature you kill locks the strand to its kind. Every further kill of that kind by your hand adds a resonance.$(br2)After $(#3fe0d0)20$() kills the strand is complete and the Siphon glows.",
+      "title": "Soul Siphon"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Kills of other kinds are ignored. $(k:sneak) + use clears the Siphon.$(br2)Bosses resist sequencing: the Wither, the Ender Dragon, the Warden and the Elder Guardian.$(br2)Made with a Create $(item)Mechanical Crafter$(): Echo Shards, Diamonds, Precision Mechanisms, a Sculk Catalyst, a Soul Lantern and Golden Sheets."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:advanced_soul_siphon",
+      "text": "A Nether Star lets the Siphon hold $(#3fe0d0)five strands$() at once, each counting its own kind.",
+      "title": "Advanced Soul Siphon"
+    }
+  ]
+}

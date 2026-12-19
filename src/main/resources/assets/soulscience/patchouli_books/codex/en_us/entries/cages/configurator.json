@@ -1,0 +1,14 @@
+{
+  "name": "Resonance Configurator",
+  "icon": "soulscience:resonance_configurator",
+  "category": "soulscience:cages",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "soulscience:resonance_configurator",
+      "text": "Use on a Resonant Spawner to tune its delays, spawns per cycle, nearby cap, player range and spawn radius.$(br2)$(l)Copy$() stores a spawner's settings in the tool; $(l)Paste$() loads them on another. Only Resonant Spawners answer it.",
+      "title": "Resonance Configurator"
+    }
+  ]
+}
