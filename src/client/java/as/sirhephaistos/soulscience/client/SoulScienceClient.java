@@ -42,8 +42,8 @@ public class SoulScienceClient implements ClientModInitializer {
 				Component.literal("Soul Science: Classic 16x"), ResourcePackActivationType.NORMAL);
 		ResourceManagerHelper.registerBuiltinResourcePack(SoulScience.id("lowpoly"), mod,
 				Component.literal("Soul Science: Low-poly"), ResourcePackActivationType.NORMAL);
-		ResourceManagerHelper.registerBuiltinResourcePack(SoulScience.id("high"), mod,
-				Component.literal("Soul Science: High 64x"), ResourcePackActivationType.NORMAL);
+		ResourceManagerHelper.registerBuiltinResourcePack(SoulScience.id("standard_32"), mod,
+				Component.literal("Soul Science: Standard 32x"), ResourcePackActivationType.NORMAL);
 		ResourceManagerHelper.registerBuiltinResourcePack(SoulScience.id("high_lowpoly"), mod,
 				Component.literal("Soul Science: High low-poly"), ResourcePackActivationType.NORMAL);
 	}
