@@ -1,0 +1,73 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "soulscience:resonant_spawner",
+          "functions": [
+            {
+              "function": "minecraft:copy_nbt",
+              "source": "block_entity",
+              "ops": [
+                {
+                  "source": "SpawnData",
+                  "target": "BlockEntityTag.SpawnData",
+                  "op": "replace"
+                },
+                {
+                  "source": "SpawnPotentials",
+                  "target": "BlockEntityTag.SpawnPotentials",
+                  "op": "replace"
+                },
+                {
+                  "source": "MinSpawnDelay",
+                  "target": "BlockEntityTag.MinSpawnDelay",
+                  "op": "replace"
+                },
+                {
+                  "source": "MaxSpawnDelay",
+                  "target": "BlockEntityTag.MaxSpawnDelay",
+                  "op": "replace"
+                },
+                {
+                  "source": "SpawnCount",
+                  "target": "BlockEntityTag.SpawnCount",
+                  "op": "replace"
+                },
+                {
+                  "source": "MaxNearbyEntities",
+                  "target": "BlockEntityTag.MaxNearbyEntities",
+                  "op": "replace"
+                },
+                {
+                  "source": "RequiredPlayerRange",
+                  "target": "BlockEntityTag.RequiredPlayerRange",
+                  "op": "replace"
+                },
+                {
+                  "source": "SpawnRange",
+                  "target": "BlockEntityTag.SpawnRange",
+                  "op": "replace"
+                },
+                {
+                  "source": "SoulScienceEntity",
+                  "target": "BlockEntityTag.SoulScienceEntity",
+                  "op": "replace"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

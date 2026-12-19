@@ -1,0 +1,21 @@
+{
+	"itemGroup.soulscience": "Soul Science",
+	"item.soulscience.soul_siphon": "Soul Siphon",
+	"item.soulscience.advanced_soul_siphon": "Advanced Soul Siphon",
+	"item.soulscience.arn_phial": "Empty ARN Phial",
+	"item.soulscience.filled_arn_phial": "Soul ARN Phial",
+	"item.soulscience.filled_arn_phial.of": "Soul ARN Phial (%s)",
+	"item.soulscience.shattered_spawner": "Shattered Spawner",
+	"block.soulscience.resonant_spawner": "Resonant Spawner",
+	"tooltip.soulscience.siphon.strands": "Strands: %s/%s",
+	"tooltip.soulscience.siphon.hint_empty": "Wear it as a charm. The first species you kill locks a strand.",
+	"tooltip.soulscience.siphon.hint": "Use with an Empty ARN Phial to bottle a complete strand. Sneak + use to clear.",
+	"tooltip.soulscience.phial.hint": "Use on a Resonant Spawner to tune it to this soul.",
+	"message.soulscience.sequencing": "Sequencing %s: %s/%s",
+	"message.soulscience.strand_complete": "Strand complete: %s. Bottle it with an Empty ARN Phial.",
+	"message.soulscience.siphon_cleared": "The siphon forgets every strand.",
+	"message.soulscience.need_phial": "You need an Empty ARN Phial.",
+	"message.soulscience.bottled": "Bottled the Soul ARN of %s.",
+	"message.soulscience.spawner_tuned": "The cage now sings %s.",
+	"trinkets.slot.charm.charm": "Charm"
+}

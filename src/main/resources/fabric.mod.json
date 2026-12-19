@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "soulscience",
+	"version": "${version}",
+	"name": "Soul Science",
+	"description": "Sequence the Soul ARN of any creature with the Hollow Choir's lost instruments, and rebuild dungeon spawners to play it back. Works with passive and modded mobs.",
+	"authors": ["SirHephaistos"],
+	"contact": {
+		"sources": "https://github.com/SirHephaistos/soulscience"
+	},
+	"license": "MIT",
+	"icon": "assets/soulscience/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["as.sirhephaistos.soulscience.SoulScience"],
+		"client": ["as.sirhephaistos.soulscience.client.SoulScienceClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"trinkets": ">=3.7.0"
+	},
+	"suggests": {
+		"create": "*"
+	}
+}
