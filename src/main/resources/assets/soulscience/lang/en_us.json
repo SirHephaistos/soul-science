@@ -20,5 +20,21 @@
   "trinkets.slot.charm.charm": "Charm",
   "block.soulscience.anima_restructurator": "Anima Restructurator",
   "goggles.soulscience.restructurator": "Restructuring:",
-  "goggles.soulscience.needs_rpm": "Needs %s RPM"
+  "goggles.soulscience.needs_rpm": "Needs %s RPM",
+  "item.soulscience.resonance_configurator": "Resonance Configurator",
+  "tooltip.soulscience.configurator.hint": "Use on a Resonant Spawner to tune it.",
+  "tooltip.soulscience.configurator.clipboard": "Holds copied spawner settings.",
+  "screen.soulscience.configurator": "Resonance Configurator",
+  "screen.soulscience.min_delay": "Min delay: %s",
+  "screen.soulscience.max_delay": "Max delay: %s",
+  "screen.soulscience.spawn_count": "Spawns per cycle: %s",
+  "screen.soulscience.max_nearby": "Max nearby: %s",
+  "screen.soulscience.player_range": "Player range: %s",
+  "screen.soulscience.spawn_range": "Spawn radius: %s",
+  "screen.soulscience.blocks": "%s blocks",
+  "screen.soulscience.apply": "Apply",
+  "screen.soulscience.copy": "Copy",
+  "screen.soulscience.paste": "Paste",
+  "message.soulscience.configured": "The cage's resonance shifts.",
+  "message.soulscience.copied": "Settings copied into the configurator."
 }

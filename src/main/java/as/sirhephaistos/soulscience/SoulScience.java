@@ -3,6 +3,7 @@ package as.sirhephaistos.soulscience;
 import as.sirhephaistos.soulscience.config.SoulConfig;
 import as.sirhephaistos.soulscience.event.SiphonKillHandler;
 import as.sirhephaistos.soulscience.event.SpawnerBreakHandler;
+import as.sirhephaistos.soulscience.network.ModNetworking;
 import as.sirhephaistos.soulscience.registry.ModBlockEntities;
 import as.sirhephaistos.soulscience.registry.ModBlocks;
 import as.sirhephaistos.soulscience.registry.ModItems;
@@ -29,6 +30,7 @@ public class SoulScience implements ModInitializer {
 		ModRecipes.register();
 		SiphonKillHandler.register();
 		SpawnerBreakHandler.register();
+		ModNetworking.register();
 		LOGGER.info("Soul Science: the Choir's instruments are awake.");
 	}
 }

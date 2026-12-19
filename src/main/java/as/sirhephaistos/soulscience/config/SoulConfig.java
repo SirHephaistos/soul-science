@@ -32,6 +32,18 @@ public final class SoulConfig {
 		/** Strands the basic and advanced siphon can track at once. */
 		public int basicSiphonStrands = 1;
 		public int advancedSiphonStrands = 5;
+		/** Limits for the Resonance Configurator. Delays are in ticks (20 = 1 s). */
+		public Bounds configuratorBounds = new Bounds();
+	}
+
+	public static final class Bounds {
+		public int minDelayTicks = 100;
+		public int maxDelayTicks = 1600;
+		public int maxSpawnCount = 6;
+		public int maxNearbyEntities = 12;
+		public int minPlayerRange = 4;
+		public int maxPlayerRange = 32;
+		public int maxSpawnRange = 6;
 	}
 
 	private SoulConfig() {}
@@ -55,6 +67,7 @@ public final class SoulConfig {
 				}
 			}
 			if (data.killsPerStrandOverrides == null) data.killsPerStrandOverrides = new LinkedHashMap<>();
+			if (data.configuratorBounds == null) data.configuratorBounds = new Bounds();
 			try (Writer w = Files.newBufferedWriter(FILE)) {
 				GSON.toJson(data, w);
 			}

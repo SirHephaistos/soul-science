@@ -1,0 +1,597 @@
+{
+  "credit": "Soul Science - Anima Restructurator (hand-written, Blockbench compatible)",
+  "textures": {
+    "ring": "soulscience:block/anima_restructurator/ring",
+    "particle": "soulscience:block/anima_restructurator/ring"
+  },
+  "elements": [
+    {
+      "name": "inner_axis_n",
+      "from": [
+        6,
+        9.5,
+        3.17
+      ],
+      "to": [
+        10,
+        10.5,
+        4.17
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            12,
+            4,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [
+            0,
+            14,
+            4,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            0,
+            13,
+            4,
+            14
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            0,
+            14,
+            4,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "name": "inner_axis_s",
+      "from": [
+        6,
+        9.5,
+        11.83
+      ],
+      "to": [
+        10,
+        10.5,
+        12.83
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            12,
+            4,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [
+            0,
+            14,
+            4,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            0,
+            14,
+            4,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            0,
+            14,
+            4,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "name": "inner_axis_w",
+      "from": [
+        3.17,
+        9.5,
+        6
+      ],
+      "to": [
+        4.17,
+        10.5,
+        10
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            12,
+            4,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [
+            0,
+            14,
+            4,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            15,
+            0,
+            16,
+            4
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            15,
+            8,
+            16,
+            12
+          ],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "name": "inner_axis_e",
+      "from": [
+        11.83,
+        9.5,
+        6
+      ],
+      "to": [
+        12.83,
+        10.5,
+        10
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            12,
+            4,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [
+            0,
+            14,
+            4,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            16,
+            0,
+            15,
+            4
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            15,
+            8,
+            16,
+            12
+          ],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [
+            8,
+            12,
+            9,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "name": "inner_diag_n",
+      "from": [
+        6,
+        9.5,
+        3.17
+      ],
+      "to": [
+        10,
+        10.5,
+        4.17
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            12,
+            8,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [
+            4,
+            14,
+            8,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            4,
+            13,
+            8,
+            14
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            4,
+            14,
+            8,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "name": "inner_diag_s",
+      "from": [
+        6,
+        9.5,
+        11.83
+      ],
+      "to": [
+        10,
+        10.5,
+        12.83
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "south": {
+          "uv": [
+            4,
+            12,
+            8,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [
+            4,
+            14,
+            8,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            4,
+            14,
+            8,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            4,
+            14,
+            8,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "name": "inner_diag_w",
+      "from": [
+        3.17,
+        9.5,
+        6
+      ],
+      "to": [
+        4.17,
+        10.5,
+        10
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "west": {
+          "uv": [
+            4,
+            12,
+            8,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "east": {
+          "uv": [
+            4,
+            14,
+            8,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            15,
+            4,
+            16,
+            8
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            15,
+            12,
+            16,
+            16
+          ],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    },
+    {
+      "name": "inner_diag_e",
+      "from": [
+        11.83,
+        9.5,
+        6
+      ],
+      "to": [
+        12.83,
+        10.5,
+        10
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            12,
+            8,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "west": {
+          "uv": [
+            4,
+            14,
+            8,
+            15
+          ],
+          "texture": "#ring"
+        },
+        "up": {
+          "uv": [
+            16,
+            4,
+            15,
+            8
+          ],
+          "texture": "#ring"
+        },
+        "down": {
+          "uv": [
+            15,
+            12,
+            16,
+            16
+          ],
+          "texture": "#ring"
+        },
+        "north": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        },
+        "south": {
+          "uv": [
+            9,
+            12,
+            10,
+            13
+          ],
+          "texture": "#ring"
+        }
+      }
+    }
+  ]
+}

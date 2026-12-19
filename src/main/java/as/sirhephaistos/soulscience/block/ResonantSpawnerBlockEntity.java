@@ -90,6 +90,23 @@ public class ResonantSpawnerBlockEntity extends BlockEntity {
 		level.sendBlockUpdated(worldPosition, state, state, 3);
 	}
 
+	public SpawnerSettings getSettings() {
+		CompoundTag tag = new CompoundTag();
+		spawner.save(tag);
+		return SpawnerSettings.fromTag(tag);
+	}
+
+	public void applySettings(SpawnerSettings settings) {
+		if (level == null) return;
+		CompoundTag tag = new CompoundTag();
+		spawner.save(tag);
+		settings.clamped().writeTo(tag);
+		spawner.load(level, worldPosition, tag);
+		setChanged();
+		BlockState state = getBlockState();
+		level.sendBlockUpdated(worldPosition, state, state, 3);
+	}
+
 	private static CompoundTag spawnData(String entityId) {
 		CompoundTag entity = new CompoundTag();
 		entity.putString("id", entityId);

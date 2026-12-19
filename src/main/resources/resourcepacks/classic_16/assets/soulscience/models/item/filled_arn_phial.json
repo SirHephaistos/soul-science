@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "soulscience:item/filled_arn_phial",
+    "layer1": "soulscience:item/filled_arn_phial_overlay"
+  }
+}
