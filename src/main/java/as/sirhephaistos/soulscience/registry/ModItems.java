@@ -24,6 +24,9 @@ public final class ModItems {
 	public static final Item RESONANT_SPAWNER = new BlockItem(ModBlocks.RESONANT_SPAWNER,
 			new Item.Properties().rarity(Rarity.EPIC));
 
+	public static final Item ANIMA_RESTRUCTURATOR = new BlockItem(ModBlocks.RESTRUCTURATOR,
+			new Item.Properties().rarity(Rarity.RARE));
+
 	public static final CreativeModeTab TAB = FabricItemGroup.builder()
 			.title(Component.translatable("itemGroup.soulscience"))
 			.icon(() -> new ItemStack(SOUL_SIPHON))
@@ -32,6 +35,7 @@ public final class ModItems {
 				out.accept(ADVANCED_SOUL_SIPHON);
 				out.accept(ARN_PHIAL);
 				out.accept(SHATTERED_SPAWNER);
+				out.accept(ANIMA_RESTRUCTURATOR);
 				out.accept(RESONANT_SPAWNER);
 			})
 			.build();
@@ -45,6 +49,7 @@ public final class ModItems {
 		item("filled_arn_phial", FILLED_ARN_PHIAL);
 		item("shattered_spawner", SHATTERED_SPAWNER);
 		item("resonant_spawner", RESONANT_SPAWNER);
+		item("anima_restructurator", ANIMA_RESTRUCTURATOR);
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, SoulScience.id("main"), TAB);
 	}
 

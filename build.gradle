@@ -10,8 +10,17 @@ base {
 }
 
 repositories {
-	maven { name = 'Ladysnake'; url = 'https://maven.ladysnake.org/releases' }
+	maven { name = 'Ladysnake'; url = 'https://maven.ladysnake.org/releases'; content { includeGroup 'dev.emi'; includeGroupByRegex 'dev\\.onyxstudios.*'; includeGroupByRegex 'org\\.ladysnake.*' } }
 	maven { name = 'TerraformersMC'; url = 'https://maven.terraformersmc.com/' }
+	// Create Fabric and its libraries (Porting Lib, Registrate, Flywheel, Milk Lib, ...)
+	maven { url = 'https://mvn.devos.one/snapshots/' }
+	maven { url = 'https://mvn.devos.one/releases/' }
+	maven { url = 'https://maven.jamieswhiteshirt.com/libs-release' }
+	maven { url = 'https://raw.githubusercontent.com/Fuzss/modresources/main/maven/' }
+	maven { url = 'https://maven.tterrag.com/' }
+	maven { url = 'https://maven.blamejared.com/' }
+	maven { url = 'https://jitpack.io/' }
+	maven { url = 'https://maven.createmod.net' } // Flywheel, Ponder
 	mavenCentral()
 }
 
@@ -34,6 +43,11 @@ dependencies {
 
 	// Trinkets: the Soul Siphon is worn in the charm slot.
 	modImplementation "dev.emi:trinkets:${project.trinkets_version}"
+
+	// Create: the Anima Restructurator is a kinetic machine.
+	modImplementation("com.simibubi.create:create-fabric-${project.minecraft_version}:${project.create_version}") {
+		exclude group: 'com.github.AlphaMode', module: 'fakeplayerapi'
+	}
 }
 
 processResources {

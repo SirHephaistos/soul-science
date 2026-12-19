@@ -15,6 +15,9 @@ public class SoulScienceClient implements ClientModInitializer {
 	public void onInitializeClient() {
 		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.RESONANT_SPAWNER, RenderType.cutout());
 		BlockEntityRenderers.register(ModBlockEntities.RESONANT_SPAWNER, ResonantSpawnerRenderer::new);
+		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.RESTRUCTURATOR, RenderType.cutout());
+		RestructuratorRenderer.initPartials();
+		BlockEntityRenderers.register(ModBlockEntities.RESTRUCTURATOR, RestructuratorRenderer::new);
 		ColorProviderRegistry.ITEM.register((stack, layer) -> layer == 1 ? FilledPhialItem.color(stack, layer) : 0xFFFFFF,
 				ModItems.FILLED_ARN_PHIAL);
 	}

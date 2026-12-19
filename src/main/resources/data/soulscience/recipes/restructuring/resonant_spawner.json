@@ -1,0 +1,39 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "create_enchantment_industry"
+      ]
+    }
+  ],
+  "type": "soulscience:restructuring",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "soulscience:shattered_spawner"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:echo_shard"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:netherite_scrap"
+      },
+      "count": 1
+    }
+  ],
+  "fluid": {
+    "fluid": "create_enchantment_industry:experience",
+    "amount": 1000
+  },
+  "processing_time": 600,
+  "result": {
+    "item": "soulscience:resonant_spawner"
+  }
+}

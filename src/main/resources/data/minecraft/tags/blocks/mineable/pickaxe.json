@@ -1,4 +1,7 @@
 {
-	"replace": false,
-	"values": ["soulscience:resonant_spawner"]
+  "replace": false,
+  "values": [
+    "soulscience:resonant_spawner",
+    "soulscience:anima_restructurator"
+  ]
 }

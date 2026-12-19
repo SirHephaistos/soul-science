@@ -6,6 +6,7 @@ import as.sirhephaistos.soulscience.event.SpawnerBreakHandler;
 import as.sirhephaistos.soulscience.registry.ModBlockEntities;
 import as.sirhephaistos.soulscience.registry.ModBlocks;
 import as.sirhephaistos.soulscience.registry.ModItems;
+import as.sirhephaistos.soulscience.registry.ModRecipes;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
@@ -25,6 +26,7 @@ public class SoulScience implements ModInitializer {
 		ModBlocks.register();
 		ModItems.register();
 		ModBlockEntities.register();
+		ModRecipes.register();
 		SiphonKillHandler.register();
 		SpawnerBreakHandler.register();
 		LOGGER.info("Soul Science: the Choir's instruments are awake.");
