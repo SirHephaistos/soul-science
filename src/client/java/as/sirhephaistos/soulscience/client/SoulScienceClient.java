@@ -26,6 +26,7 @@ public class SoulScienceClient implements ClientModInitializer {
 		BlockEntityRenderers.register(ModBlockEntities.RESONANT_SPAWNER, ResonantSpawnerRenderer::new);
 		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.RESTRUCTURATOR, RenderType.cutout());
 		RestructuratorRenderer.initPartials();
+		net.createmod.ponder.foundation.PonderIndex.addPlugin(new as.sirhephaistos.soulscience.client.ponder.SoulSciencePonderPlugin());
 		BlockEntityRenderers.register(ModBlockEntities.RESTRUCTURATOR, RestructuratorRenderer::new);
 		ConfiguratorItem.screenOpener = pos -> {
 			var mc = Minecraft.getInstance();

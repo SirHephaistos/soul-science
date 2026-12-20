@@ -38,5 +38,12 @@
   "message.soulscience.configured": "The cage's resonance shifts.",
   "message.soulscience.copied": "Settings copied into the configurator.",
   "item.soulscience.codex": "Codex of the Hollow Choir",
-  "message.soulscience.codex.no_patchouli": "The pages are blank. (Install Patchouli to read the Codex.)"
+  "message.soulscience.codex.no_patchouli": "The pages are blank. (Install Patchouli to read the Codex.)",
+  "soulscience.ponder.restructurator.header": "Rebuilding Spawners with the Anima Restructurator",
+  "soulscience.ponder.restructurator.text_1": "The Anima Restructurator rebuilds Shattered Spawners into Resonant Spawners",
+  "soulscience.ponder.restructurator.text_2": "Power it with a shaft from below, at 64 RPM or more. Faster shafts work faster",
+  "soulscience.ponder.restructurator.text_3": "Insert a Shattered Spawner, 4 Echo Shards and a Netherite Scrap by hand, funnel, hopper or belt",
+  "soulscience.ponder.restructurator.text_4": "Pipe in 1000 mB of Liquid Experience from any side. Without Create Enchantment Industry, 16 Experience Nuggets are used instead",
+  "soulscience.ponder.restructurator.text_5": "The rings speed up and the core pulses while it works",
+  "soulscience.ponder.restructurator.text_6": "Use it with an empty hand to take the Resonant Spawner. With nothing finished, an empty hand takes the inputs back"
 }

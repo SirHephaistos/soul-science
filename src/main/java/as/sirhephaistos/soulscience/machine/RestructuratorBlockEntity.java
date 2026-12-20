@@ -147,6 +147,11 @@ public class RestructuratorBlockEntity extends KineticBlockEntity {
 					cz + (level.random.nextDouble() - 0.5) * 0.6, 0, 0, 0);
 	}
 
+	/** Ponder scenes only: drive the animation without a real recipe. */
+	public void setPonderWorking(boolean value) {
+		working = value;
+	}
+
 	private void setWorking(boolean value) {
 		if (working != value) {
 			working = value;
