@@ -16,4 +16,4 @@ Requires Fabric API, Create (Fabric) 6, Trinkets. Optional: Patchouli, Create En
 
 Build: `./gradlew build` (JDK 21, targets Java 17).
 
-License: MIT.
+License: code under MIT (`LICENSE`); art assets (textures, models, icons) All Rights Reserved (`LICENSE-ASSETS`).
