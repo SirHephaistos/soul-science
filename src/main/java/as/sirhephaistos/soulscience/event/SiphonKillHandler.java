@@ -3,7 +3,7 @@ package as.sirhephaistos.soulscience.event;
 import as.sirhephaistos.soulscience.config.SoulConfig;
 import as.sirhephaistos.soulscience.item.SoulSiphonItem;
 import dev.emi.trinkets.api.TrinketsApi;
-import net.fabricmc.fabric.api.entity.event.v1.ServerEntityCombatEvents;
+import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -14,15 +14,19 @@ import net.minecraft.world.item.ItemStack;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Credits player kills to the first worn (then carried) Soul Siphon that can take the species. */
+/**
+ * Credits player kills to the first worn (then carried) Soul Siphon that can take the species. A kill counts when the
+ * player dealt the killing blow, or when the mob dies of something else (fire, fall, lava, void...) within vanilla's
+ * kill-credit window after the player last hurt it, the same rule vanilla uses for XP and player-kill loot.
+ */
 public final class SiphonKillHandler {
 	private SiphonKillHandler() {}
 
 	public static void register() {
-		ServerEntityCombatEvents.AFTER_KILLED_OTHER_ENTITY.register((level, killer, killed) -> {
-			if (!(killer instanceof ServerPlayer player)) return;
-			LivingEntity victim = killed;
-			if (!SoulSiphonItem.canSequence(victim)) return;
+		ServerLivingEntityEvents.AFTER_DEATH.register((victim, source) -> {
+			ServerPlayer player = creditedPlayer(victim, source);
+			if (player == null || !SoulSiphonItem.canSequence(victim)) return;
+			var level = player.serverLevel();
 
 			for (ItemStack stack : siphons(player)) {
 				SoulSiphonItem siphon = (SoulSiphonItem) stack.getItem();
@@ -40,6 +44,12 @@ public final class SiphonKillHandler {
 				return;
 			}
 		});
+	}
+
+	private static ServerPlayer creditedPlayer(LivingEntity victim, net.minecraft.world.damagesource.DamageSource source) {
+		if (source.getEntity() instanceof ServerPlayer direct) return direct;
+		LivingEntity credit = victim.getKillCredit();
+		return credit instanceof ServerPlayer player ? player : null;
 	}
 
 	private static List<ItemStack> siphons(ServerPlayer player) {
