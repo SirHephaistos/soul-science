@@ -118,6 +118,9 @@ public class RestructuratorBlockEntity extends KineticBlockEntity {
 		if (progress >= recipe.get().processingTime()) {
 			finish(recipe.get());
 			progress = 0;
+			sendData();
+		} else if (level.getGameTime() % 10 == 0) {
+			sendData(); // keep the goggle percentage live on clients
 		}
 	}
 
