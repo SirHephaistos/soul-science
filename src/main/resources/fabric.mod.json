@@ -10,7 +10,7 @@
 	"contact": {
 		"sources": "https://github.com/SirHephaistos/soulscience"
 	},
-	"license": ["MIT", "LicenseRef-All-Rights-Reserved-Assets"],
+	"license": ["MIT", "LicenseRef-Assets-No-License"],
 	"icon": "assets/soulscience/icon.png",
 	"environment": "*",
 	"entrypoints": {
