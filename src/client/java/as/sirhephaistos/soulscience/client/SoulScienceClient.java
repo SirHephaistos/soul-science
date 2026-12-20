@@ -21,6 +21,14 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 public class SoulScienceClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
+		net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback.EVENT.register((stack, context, lines) -> {
+			if (stack.is(as.sirhephaistos.soulscience.registry.ModItems.RESONANT_SPAWNER)) {
+				net.minecraft.nbt.CompoundTag be = stack.getTagElement("BlockEntityTag");
+				if (be != null && be.getBoolean("SoulScienceUnbound"))
+					lines.add(Component.translatable("tooltip.soulscience.spawner_unbound")
+							.withStyle(net.minecraft.ChatFormatting.LIGHT_PURPLE));
+			}
+		});
 		registerTexturePacks();
 		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.RESONANT_SPAWNER, RenderType.cutout());
 		BlockEntityRenderers.register(ModBlockEntities.RESONANT_SPAWNER, ResonantSpawnerRenderer::new);

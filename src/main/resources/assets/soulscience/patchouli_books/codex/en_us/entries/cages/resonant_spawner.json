@@ -13,6 +13,11 @@
     {
       "type": "patchouli:text",
       "text": "Mined with a pickaxe, it keeps its creature and its settings."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Unbinding",
+      "text": "Use a $(item)Nether Star$() on a Resonant Spawner to unbind it: it then spawns with no one nearby, as long as its chunk is loaded. The star is consumed once; the cage stays unbound when mined.$(br2)A redstone signal still silences it."
     }
   ]
 }

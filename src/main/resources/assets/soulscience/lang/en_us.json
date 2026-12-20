@@ -45,5 +45,8 @@
   "soulscience.ponder.restructurator.text_3": "Insert a Shattered Spawner, 4 Echo Shards and a Netherite Scrap by hand, funnel, hopper or belt",
   "soulscience.ponder.restructurator.text_4": "Pipe in 1000 mB of Liquid Experience from any side. Without Create Enchantment Industry, 16 Experience Nuggets are used instead",
   "soulscience.ponder.restructurator.text_5": "The rings speed up and the core pulses while it works",
-  "soulscience.ponder.restructurator.text_6": "Use it with an empty hand to take the Resonant Spawner. With nothing finished, an empty hand takes the inputs back"
+  "soulscience.ponder.restructurator.text_6": "Use it with an empty hand to take the Resonant Spawner. With nothing finished, an empty hand takes the inputs back",
+  "message.soulscience.spawner_unbound": "The cage hums on its own now. It no longer needs anyone nearby.",
+  "message.soulscience.spawner_already_unbound": "This cage is already unbound.",
+  "tooltip.soulscience.spawner_unbound": "Unbound: runs without a player nearby"
 }

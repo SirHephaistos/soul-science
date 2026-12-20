@@ -57,6 +57,11 @@
                   "source": "SoulScienceEntity",
                   "target": "BlockEntityTag.SoulScienceEntity",
                   "op": "replace"
+                },
+                {
+                  "source": "SoulScienceUnbound",
+                  "target": "BlockEntityTag.SoulScienceUnbound",
+                  "op": "replace"
                 }
               ]
             }

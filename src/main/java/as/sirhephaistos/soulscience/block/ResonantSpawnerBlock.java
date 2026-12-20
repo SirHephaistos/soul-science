@@ -47,9 +47,29 @@ public class ResonantSpawnerBlock extends BaseEntityBlock {
 				level.isClientSide ? ResonantSpawnerBlockEntity::clientTick : ResonantSpawnerBlockEntity::serverTick);
 	}
 
+	private static boolean isUnbindItem(ItemStack stack) {
+		net.minecraft.resources.ResourceLocation id = net.minecraft.resources.ResourceLocation.tryParse(
+				as.sirhephaistos.soulscience.config.SoulConfig.get().unbindItem);
+		return id != null && !stack.isEmpty()
+				&& net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(stack.getItem()).equals(id);
+	}
+
 	@Override
 	public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
 		ItemStack held = player.getItemInHand(hand);
+		if (isUnbindItem(held)) {
+			if (!(level.getBlockEntity(pos) instanceof ResonantSpawnerBlockEntity spawner)) return InteractionResult.PASS;
+			if (!level.isClientSide) {
+				if (spawner.unbind()) {
+					if (!player.getAbilities().instabuild) held.shrink(1);
+					level.playSound(null, pos, SoundEvents.BEACON_ACTIVATE, SoundSource.BLOCKS, 1.0F, 1.0F);
+					player.displayClientMessage(Component.translatable("message.soulscience.spawner_unbound"), true);
+				} else {
+					player.displayClientMessage(Component.translatable("message.soulscience.spawner_already_unbound"), true);
+				}
+			}
+			return InteractionResult.sidedSuccess(level.isClientSide);
+		}
 		if (!held.is(ModItems.FILLED_ARN_PHIAL)) return InteractionResult.PASS;
 		Optional<EntityType<?>> type = FilledPhialItem.getEntity(held);
 		if (type.isEmpty()) return InteractionResult.PASS;

@@ -32,6 +32,8 @@ public final class SoulConfig {
 		/** Strands the basic and advanced siphon can track at once. */
 		public int basicSiphonStrands = 1;
 		public int advancedSiphonStrands = 5;
+		/** Item used on a Resonant Spawner to make it run without a player nearby (while its chunk is loaded). */
+		public String unbindItem = "minecraft:nether_star";
 		/** Limits for the Resonance Configurator. Delays are in ticks (20 = 1 s). */
 		public Bounds configuratorBounds = new Bounds();
 	}

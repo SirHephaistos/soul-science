@@ -10,7 +10,10 @@
 	"contact": {
 		"sources": "https://github.com/SirHephaistos/soulscience"
 	},
-	"license": ["MIT", "LicenseRef-Assets-No-License"],
+	"license": [
+		"MIT",
+		"LicenseRef-Assets-No-License"
+	],
 	"icon": "assets/soulscience/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -31,5 +34,8 @@
 	},
 	"recommends": {
 		"patchouli": "*"
-	}
+	},
+	"mixins": [
+		"soulscience.mixins.json"
+	]
 }
