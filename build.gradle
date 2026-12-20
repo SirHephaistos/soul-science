@@ -46,6 +46,7 @@ dependencies {
 
 	// Create: the Anima Restructurator is a kinetic machine.
 	// Patchouli: optional guide book, runtime only in dev.
+	modCompileOnly "vazkii.patchouli:Patchouli:1.20.1-84-FABRIC"
 	modLocalRuntime "vazkii.patchouli:Patchouli:1.20.1-84-FABRIC"
 
 	modImplementation("com.simibubi.create:create-fabric-${project.minecraft_version}:${project.create_version}") {

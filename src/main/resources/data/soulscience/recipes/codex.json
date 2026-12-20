@@ -1,20 +1,10 @@
 {
-  "fabric:load_conditions": [
-    {
-      "condition": "fabric:all_mods_loaded",
-      "values": [
-        "patchouli"
-      ]
-    }
-  ],
-  "type": "patchouli:shapeless_book_recipe",
+  "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:book"
-    },
-    {
-      "item": "minecraft:soul_sand"
-    }
+    { "item": "minecraft:book" },
+    { "item": "minecraft:skeleton_skull" },
+    { "item": "minecraft:amethyst_shard" },
+    { "item": "minecraft:sculk" }
   ],
-  "book": "soulscience:codex"
+  "result": { "item": "soulscience:codex" }
 }

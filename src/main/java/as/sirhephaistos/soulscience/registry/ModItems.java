@@ -1,6 +1,7 @@
 package as.sirhephaistos.soulscience.registry;
 
 import as.sirhephaistos.soulscience.SoulScience;
+import as.sirhephaistos.soulscience.item.CodexItem;
 import as.sirhephaistos.soulscience.item.ConfiguratorItem;
 import as.sirhephaistos.soulscience.item.FilledPhialItem;
 import as.sirhephaistos.soulscience.item.SoulSiphonItem;
@@ -28,12 +29,14 @@ public final class ModItems {
 	public static final Item ANIMA_RESTRUCTURATOR = new BlockItem(ModBlocks.RESTRUCTURATOR,
 			new Item.Properties().rarity(Rarity.RARE));
 
+	public static final Item CODEX = new CodexItem(new Item.Properties().stacksTo(1));
 	public static final Item RESONANCE_CONFIGURATOR = new ConfiguratorItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE));
 
 	public static final CreativeModeTab TAB = FabricItemGroup.builder()
 			.title(Component.translatable("itemGroup.soulscience"))
 			.icon(() -> new ItemStack(SOUL_SIPHON))
 			.displayItems((params, out) -> {
+				out.accept(CODEX);
 				out.accept(SOUL_SIPHON);
 				out.accept(ADVANCED_SOUL_SIPHON);
 				out.accept(ARN_PHIAL);
@@ -55,6 +58,7 @@ public final class ModItems {
 		item("resonant_spawner", RESONANT_SPAWNER);
 		item("anima_restructurator", ANIMA_RESTRUCTURATOR);
 		item("resonance_configurator", RESONANCE_CONFIGURATOR);
+		item("codex", CODEX);
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, SoulScience.id("main"), TAB);
 	}
 

@@ -36,5 +36,7 @@
   "screen.soulscience.copy": "Copy",
   "screen.soulscience.paste": "Paste",
   "message.soulscience.configured": "The cage's resonance shifts.",
-  "message.soulscience.copied": "Settings copied into the configurator."
+  "message.soulscience.copied": "Settings copied into the configurator.",
+  "item.soulscience.codex": "Codex of the Hollow Choir",
+  "message.soulscience.codex.no_patchouli": "The pages are blank. (Install Patchouli to read the Codex.)"
 }

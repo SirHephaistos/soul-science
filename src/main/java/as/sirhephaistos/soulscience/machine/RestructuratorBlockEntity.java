@@ -220,12 +220,13 @@ public class RestructuratorBlockEntity extends KineticBlockEntity {
 			sendData();
 			return InteractionResult.SUCCESS;
 		}
-		if (player.isShiftKeyDown()) {
-			for (int i = 0; i < inputs.getContainerSize(); i++) {
-				ItemStack stack = inputs.removeItemNoUpdate(i);
-				if (!stack.isEmpty()) player.getInventory().placeItemBackInInventory(stack);
-			}
+		// Empty hand with no result waiting: hand back the last inserted stack.
+		for (int i = inputs.getContainerSize() - 1; i >= 0; i--) {
+			ItemStack stack = inputs.removeItemNoUpdate(i);
+			if (stack.isEmpty()) continue;
+			player.getInventory().placeItemBackInInventory(stack);
 			progress = 0;
+			level.playSound(null, getBlockPos(), SoundEvents.ITEM_FRAME_REMOVE_ITEM, SoundSource.BLOCKS, 0.8F, 0.8F);
 			sendData();
 			return InteractionResult.SUCCESS;
 		}
